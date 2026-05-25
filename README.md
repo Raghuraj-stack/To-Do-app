@@ -1,4 +1,6 @@
 # React + Vite
+<img width="1919" height="1014" alt="image" src="https://github.com/user-attachments/assets/674c950f-8ef6-4e5e-8985-8e3bd6d7b81f" />
+
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
